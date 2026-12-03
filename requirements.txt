@@ -1,4 +1,5 @@
-flask
-requests
-Pillow
-gunicorn
+   flask
+   requests
+   gunicorn
+   Pillow
+
